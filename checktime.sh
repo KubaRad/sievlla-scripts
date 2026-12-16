@@ -2,4 +2,4 @@
 
 export PYTHONPATH=/home/dietpi/meteologger/packages/
 
-/usr/bin/python3 /home/dietpi/meteologger/packages/sievlla_stationlogger/checktime.py
+/home/dietpi/meteologger/venv/bin/python3 /home/dietpi/meteologger/packages/sievlla_stationlogger/checktime.py
